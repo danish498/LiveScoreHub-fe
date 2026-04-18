@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: var(--font-display-sans), sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+  --color-canvas: #08111f;
+  --color-surface: rgba(8, 17, 31, 0.76);
+  --color-surface-strong: rgba(7, 13, 24, 0.92);
+  --color-line: rgba(148, 163, 184, 0.16);
+  --color-copy: #e5eefb;
+  --color-muted: #8ea2c2;
+  --color-accent: #f7c94b;
+  --color-accent-strong: #ff8f3d;
+  --color-success: #33d17a;
+  --color-warning: #ffb84d;
+  --color-danger: #ff6b6b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(74, 222, 128, 0.16), transparent 28%),
+    radial-gradient(circle at top right, rgba(247, 201, 75, 0.18), transparent 26%),
+    linear-gradient(180deg, #0c1830 0%, #08111f 52%, #060c17 100%);
+  color: var(--color-copy);
+}
+
+body {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(74, 222, 128, 0.16), transparent 28%),
+    radial-gradient(circle at top right, rgba(247, 201, 75, 0.18), transparent 26%),
+    linear-gradient(180deg, #0c1830 0%, #08111f 52%, #060c17 100%);
+  color: var(--color-copy);
+  font-family: var(--font-sans);
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(247, 201, 75, 0.35);
+  color: white;
+}
